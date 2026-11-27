@@ -1,20 +1,25 @@
-# Aman Kokate Portfolio
+# Aman Kokate – Developer Portfolio
 
-A responsive personal portfolio built with semantic HTML5, CSS3, and vanilla JavaScript.
+A personal portfolio showcasing my skills, projects, experience, education, and achievements.
 
-## Run locally
+### Tech Stack
+- HTML5
+- CSS3
+- JavaScript
 
-Open `index.html` directly, or start a local server:
+### Features
+- Responsive and minimal design
+- Smooth navigation
+- Skills and project showcase
+- Experience and education sections
+- Publications and achievements
 
-```powershell
-python -m http.server 8000
-```
+### Live Demo
+[View Portfolio](https://YOUR_USERNAME.github.io/developer-portfolio/)
 
-Then visit `http://localhost:8000/`.
+### Contact
+- **GitHub:** [Aman Kokate](https://github.com/AmanKokate)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
 
-## Structure
-
-- `index.html` - Semantic page content
-- `css/style.css` - Design system and responsive layouts
-- `js/script.js` - Navigation, reveal, and footer interactions
-- `assets/resume/Aman-Kokate-Resume.pdf` - Resume download
+---
+© 2026 Aman Kokate. All rights reserved.
