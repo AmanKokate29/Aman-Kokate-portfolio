@@ -15,7 +15,7 @@ A personal portfolio showcasing my skills, projects, experience, education, and 
 - Publications and achievements
 
 ### Live Demo
-[View Portfolio](https://YOUR_USERNAME.github.io/developer-portfolio/)
+[View Portfolio](https://portfolio-liard-one-62.vercel.app/)
 
 ### Contact
 - **GitHub:** [Aman Kokate](https://github.com/AmanKokate)
