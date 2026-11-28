@@ -14,8 +14,7 @@ A personal portfolio showcasing my skills, projects, experience, education, and 
 - Experience and education sections
 - Publications and achievements
 
-### Live Demo
-[View Portfolio](https://portfolio-liard-one-62.vercel.app/)
+[View Portfolio](https://aman-kokate-portfolio.vercel.app/)
 
 ### Contact
 - **GitHub:** [Aman Kokate](https://github.com/AmanKokate)
